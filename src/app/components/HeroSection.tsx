@@ -11,24 +11,26 @@ export default function HeroSection() {
         <div className="order-1 lg:order-1 mt-8 lg:mt-[-200] px-2 sm:px-4 lg:px-6">
           <div className="mt-0 lg:mt-[-280] px-2 sm:px-4">
             <p className="text-[var(--foreground)] font-semibold text-sm sm:text-base">IT Support For Business</p>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[var(--foreground)]">
-              With ANAYANEX
+            <h1 className="text-4xl md:text-4xl lg:text-6xl font-bold text-[var(--foreground)]">
+              Welcome to ANAYANEX
             </h1>
             <p className="text-[var(--foreground)] text-base sm:text-lg leading-relaxed mt-4 opacity-80">
-              Completely synergize resource taxing relationships via premier niche markets. 
-              Professionally cultivate one-to-one customer service with robust ideas.
+              At ANAYANEX, we harness cutting-edge technology to transform your challenges into seamless solutions. From AI-powered analytics to robust software development and futuristic IoT applications, we&apos;re committed to pushing the boundaries of innovation.
             </p>
           </div>
           
           <div className="flex flex-wrap gap-2 sm:gap-3 lg:gap-4 mt-6 px-2 sm:px-4">
             <button className="text-[var(--foreground)] px-3 sm:px-4 lg:px-6 py-1 sm:py-2 rounded-full text-xs sm:text-sm font-semibold border border-[var(--foreground)] bg-transparent hover:bg-[var(--foreground)] hover:text-[var(--background)] transition-colors">
-              Software Development
+              Custom Software Development
             </button>
             <button className="text-[var(--foreground)] px-3 sm:px-4 lg:px-6 py-1 sm:py-2 rounded-full text-xs sm:text-sm font-semibold border border-[var(--foreground)] bg-transparent hover:bg-[var(--foreground)] hover:text-[var(--background)] transition-colors">
               Cloud Solution
             </button>
             <button className="text-[var(--foreground)] px-3 sm:px-4 lg:px-6 py-1 sm:py-2 rounded-full text-xs sm:text-sm font-semibold border border-[var(--foreground)] bg-transparent hover:bg-[var(--foreground)] hover:text-[var(--background)] transition-colors">
-              IT Solution
+              Industry Expertise
+            </button>
+            <button className="text-[var(--foreground)] px-3 sm:px-4 lg:px-6 py-1 sm:py-2 rounded-full text-xs sm:text-sm font-semibold border border-[var(--foreground)] bg-transparent hover:bg-[var(--foreground)] hover:text-[var(--background)] transition-colors">
+              AI & Machine Learning
             </button>
             <button className="text-[var(--foreground)] px-3 sm:px-4 lg:px-6 py-1 sm:py-2 rounded-full text-xs sm:text-sm font-semibold border border-[var(--foreground)] bg-transparent hover:bg-[var(--foreground)] hover:text-[var(--background)] transition-colors">
               Data Analytics

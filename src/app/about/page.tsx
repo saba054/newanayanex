@@ -82,8 +82,8 @@ export default function AboutPage() {
             <div className="relative z-10 max-w-7xl mx-auto h-full px-6 flex items-center">
               <div className="max-w-2xl">
                 <p className="text-[var(--foreground)] font-semibold text-base mb-4">About ANAYANEX</p>
-                <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[var(--foreground)] leading-tight mb-6">
-                  Empowering
+                <h1 className="text-4xl md:text-4xl lg:text-6xl font-bold text-[var(--foreground)] leading-tight mb-6">
+                  We’re More Than a Tech Company
                   <br />
                   <span className="text-[var(--foreground)]">
                     Digital Innovation
